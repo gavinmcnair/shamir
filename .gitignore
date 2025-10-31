@@ -1,0 +1,44 @@
+# Binaries built by Go
+bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, coverage, and output
+*.test
+*.out
+*.coverprofile
+*.cover
+coverage/
+testdata/
+
+# Go workspace file (optional for Go 1.18+)
+go.work
+go.work.sum
+
+# Vendor dependency directory
+vendor/
+
+# Temporary or IDE-specific files
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+# macOS system files
+.DS_Store
+
+# VSCode settings (optional, if not to be synced)
+.vscode/
+
+# JetBrains IDEs
+.idea/
+
+# Sublime
+*.sublime-workspace
+*.sublime-project
+
+# Emacs backup files
+*#
